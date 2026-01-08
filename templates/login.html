@@ -1,0 +1,37 @@
+<!-- templates/login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In - Expense Tracker</title>
+    <link rel="stylesheet" href="../style/common.css">
+    <link rel="stylesheet" href="../style/login.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Expense Tracker</h1>
+        </header>
+        <main>
+            <form id="login-form">
+                <h2>Log In</h2>
+                <div class="form-group">
+                    <label for="username">Email:</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit">Log In</button>
+                <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+            </form>
+        </main>
+        <footer>
+            <p>&copy; 2026 Expense Tracker</p>
+        </footer>
+    </div>
+    <script src="../js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+/* style/signup.css */
+#signup-form {
+  max-width: 400px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+#signup-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#signup-form p {
+  text-align: center;
+}
